@@ -180,7 +180,6 @@ ffmpeg -i 原始影片.mp4 -an -vf "fps=30,scale=1280:-2" -c:v libx264 -crf 30 -
 | 管道 | 內容 |
 |:--|:--|
 | **Email** | [a437777@gmail.com](mailto:a437777@gmail.com) |
-| **電話** | 0967-187-303 |
 | **GitHub** | [github.com/AtayalLin](https://github.com/AtayalLin) |
 | **工作地點** | 高雄、台北、新北、台中，可遠端 |
 | **履歷** | [線上瀏覽](https://atayallin.github.io/portfolio/contact.html)、[PDF](履歷pdf/林家齊履歷_20261222.pdf) |
