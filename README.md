@@ -268,7 +268,7 @@ cd portfolio
 
 | 管道 | 連結 |
 |---|---|
-| ✉️ Email | <a437777jp@gmail.com> |
+| ✉️ Email | <a437777@gmail.com> |
 | 📞 電話 | 0967-187-303 |
 | 🐙 GitHub | [github.com/AtayalLin](https://github.com/AtayalLin) |
 | 📍 所在地 | 高雄市左營區（可到台北、新北、台中，或遠端） |
