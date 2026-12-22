@@ -18,6 +18,10 @@
 <meta name="theme-color" content="#F4F5F1" />
 <script>
   document.documentElement.classList.add("js");
+  /* 視覺特效：偏好減少動態、或使用者自己關掉時不啟用 */
+  try {
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && localStorage.getItem("ataya-fx") !== "off") document.documentElement.classList.add("fx");
+  } catch (e) {}
   /* 在繪製前套用主題，避免畫面閃爍 */
   try {
     var t = localStorage.getItem("ataya-theme");
@@ -29,6 +33,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" />
 <link rel="stylesheet" href="style/site.css?v=6" />
+<link rel="stylesheet" href="style/effects.css?v=1" />
 </head>
 <body>
 <a class="skip" href="#main">跳到主要內容</a>
@@ -93,6 +98,8 @@
       <p class="status"><span class="status__dot" aria-hidden="true"></span>求職中，錄取後一週可上班</p>
       <div class="dim">
         <h1 class="hero__name">林家齊</h1>
+        <span class="dim__ghost" aria-hidden="true">林家齊</span>
+        <span class="dim__scan" aria-hidden="true"></span>
         <!-- 製圖尺寸線：數字是姓名目前實際的渲染尺寸 -->
         <span class="dim__x needs-js" aria-hidden="true"><b data-dim="w"></b></span>
         <span class="dim__y needs-js" aria-hidden="true"><b data-dim="h"></b></span>
@@ -152,6 +159,7 @@
           <path class="ov__main" d="M32 46 H282 M481 46 H525 M712 46 H983" />
           <path class="ov__branch" d="M282 46 C304 46 304 14 326 14 H437 C459 14 459 46 481 46" />
           <path class="ov__branch" d="M525 46 C547 46 547 14 569 14 H668 C690 14 690 46 712 46" />
+          <path class="ov__pulse" pathLength="100" d="M32 46 H282 C304 46 304 14 326 14 H437 C459 14 459 46 481 46 H525 C547 46 547 14 569 14 H668 C690 14 690 46 712 46 H983" />
         </svg>
         <span class="ov__dot" style="left:3.2%"></span>
         <span class="ov__dot" style="left:15.4%"></span>
@@ -656,5 +664,6 @@
 <script src="app.js?v=6" defer></script>
 <script src="js/lab.js?v=6" defer></script>
 <script src="js/palette.js?v=6" defer></script>
+<script src="js/effects.js?v=1" defer></script>
 </body>
 </html>

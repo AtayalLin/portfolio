@@ -42,6 +42,7 @@
     { group: "動作", label: "下載履歷 PDF", keys: "resume cv", run: click('.topbar a[download]') },
     { group: "動作", label: "複製 Email", keys: "copy mail 聯絡", run: click("[data-copy]"), after: "#contact" },
     { group: "動作", label: "切換深色／淺色", keys: "theme dark light 主題", run: click(".theme-btn") },
+    { group: "動作", label: "開啟／關閉視覺特效", keys: "effects fx 動畫", run: function () { document.dispatchEvent(new CustomEvent("portfolio:fx")); } },
     { group: "動作", label: "開啟 GitHub", keys: "github source 原始碼", run: function () { window.open("https://github.com/AtayalLin", "_blank", "noopener"); } }
   ];
 

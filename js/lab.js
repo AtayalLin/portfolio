@@ -109,9 +109,21 @@
     return { item: item, li: li, num: li.querySelector("b"), bar: li.querySelector("u") };
   });
 
+  /* 扣庫存時，扣掉的數量從數字旁浮出 */
+  function floatDelta(li, amount) {
+    var tag = document.createElement("em");
+    tag.className = "lab__delta";
+    tag.setAttribute("aria-hidden", "true");
+    tag.textContent = "−" + amount.toLocaleString("en-US");
+    tag.addEventListener("animationend", function () { tag.remove(); });
+    li.appendChild(tag);
+  }
+
   function paintStock(stock, start) {
     rows.forEach(function (r) {
       var v = stock[r.item.key];
+      if (r.last !== undefined && v < r.last && document.documentElement.classList.contains("fx")) floatDelta(r.li, r.last - v);
+      r.last = v;
       r.num.textContent = v.toLocaleString("en-US").replace("-", "−") + " g";
       r.bar.style.transform = "scaleX(" + Math.max(0, v / start[r.item.key]).toFixed(4) + ")";
       r.li.classList.toggle("is-negative", v < 0);
