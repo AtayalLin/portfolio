@@ -145,10 +145,10 @@
 
 ```bash
 # 克隆專案
-git clone https://github.com/AtayalLin/AtayaHtml.git
+git clone https://github.com/AtayalLin/portfolio.git
 
 # 進入作品1目錄
-cd AtayaHtml/作品1
+cd portfolio/作品1
 
 # 使用Live Server或任何HTTP伺服器開啟
 # 推薦使用 VS Code 的 Live Server 擴充功能
@@ -225,8 +225,8 @@ cd AtayaHtml/作品1
 ## 📞 聯絡資訊
 
 - **開發者**: Ataya
-- **專案連結**: [GitHub Repository](https://github.com/AtayalLin/AtayaHtml)
-- **線上展示**: [網站連結] : https://atayallin.github.io/AtayaHtml/%E4%BD%9C%E5%93%811/index.html
+- **專案連結**: [GitHub Repository](https://github.com/AtayalLin/portfolio)
+- **線上展示**: [網站連結] : https://atayallin.github.io/portfolio/%E4%BD%9C%E5%93%811/index.html
 
 ---
 
