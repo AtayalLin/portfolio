@@ -4,7 +4,7 @@
 > 這個網站把作品、經歷和每一段空檔期都整理在同一頁，讓招募方在幾分鐘內確認：
 > 我已經準備好以前端／全端工程師的身分投入工作。
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-atayallin.github.io%2FAtayaHtml-5C7A2B?style=for-the-badge&logo=github&logoColor=white)](https://atayallin.github.io/AtayaHtml/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-atayallin.github.io%2Fportfolio-5C7A2B?style=for-the-badge&logo=github&logoColor=white)](https://atayallin.github.io/portfolio/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
@@ -36,9 +36,9 @@
 
 ## 專案簡介
 
-`AtayaHtml` 是 **林家齊（Lin Chia-Chi）** 的求職作品集網站，應徵職缺為前端工程師／全端工程師。
+`portfolio`（原名 AtayaHtml）是 **林家齊（Lin Chia-Chi）** 的求職作品集網站，應徵職缺為前端工程師／全端工程師。
 
-2026 年 10 月依新版履歷全面翻新，設計目標只有一個：**讓 HR 與面試官快速、可驗證地看懂我**。
+2026 年 12 月依新版履歷更新，設計目標只有一個：**讓 HR 與面試官快速、可驗證地看懂我**。
 
 - 開場就看到求職條件、主力技術與可驗證的成果數字
 - 主要作品附上操作影片，不用離開頁面就能看到實際畫面
@@ -48,7 +48,7 @@
 
 ## 線上預覽
 
-🔗 **[atayallin.github.io/AtayaHtml](https://atayallin.github.io/AtayaHtml/)**
+🔗 **[atayallin.github.io/portfolio](https://atayallin.github.io/portfolio/)**
 
 ## 設計概念
 
@@ -61,6 +61,7 @@
 | Commit graph 經歷 | 主線是工作與轉職，旁支是空檔期，`HEAD` 標示目前狀態 |
 | 2014–2026 時間總覽 | 十年經歷壓縮成一條線，不用捲動就能看到全貌 |
 | 左側縱書欄 | 參考日本網站的直排側欄，顯示目前閱讀的區塊 |
+| 姓名尺寸線 | 仿建築圖面的尺寸標註，數字是姓名在目前螢幕上的實際像素 |
 | 右側 commit 進度欄 | 隨捲動填滿，每個節點可點擊跳轉 |
 
 配色以**橄欖綠**為主色（對應履歷標題色），**琥珀色**只用在空檔期，讓兩種資訊一眼就能區分。
@@ -70,10 +71,11 @@
 | 區塊 | ID | 內容 |
 |---|---|---|
 | 開場 | `#top` | 求職狀態、姓名與職稱、自我介紹、技術規格表、求職條件標題欄、時間總覽、四個成果數字 |
-| 專案作品 | `#work` | 兩個主打全端專案＋四個其他作品，五支操作影片 |
+| 專案作品 | `#work` | 四個主要專案＋四個其他作品，可依技術篩選；五支操作影片 |
+| 互動拆解 | `#lab` | 模擬出餐扣庫存，可切換情況並關閉交易與鎖定比較結果 |
 | 工作經歷與轉職歷程 | `#career` | Commit graph 時間線＋固定在側邊的經歷摘要 |
-| 技術能力 | `#skills` | 主力／次專長／已實作三級框架，加上七類技能表 |
-| 工作習慣 | `#value` | 轉職背景帶來的三個工作習慣 |
+| 技術能力 | `#skills` | 五個可點選的框架（點了會篩出對應作品），加上八類技能表 |
+| 我怎麼解決問題 | `#value` | 三個來自實際專案的做法 |
 | 學歷、培訓與證照 | `#credentials` | 840 小時全端培訓、六角學院體驗營、技術士與國際證照 |
 | 聯絡 | `#contact` | Email、電話、GitHub、履歷線上瀏覽與下載 |
 
@@ -83,8 +85,11 @@
 
 | 類別 | 細節 |
 |---|---|
+| 🧪 **互動拆解** | `js/lab.js` 的 `simulate()` 是純函式，負責算出每一步與庫存；畫面只負責播放結果 |
+| ⌨️ **快速選單** | `Ctrl`／`⌘` + `K` 開啟，原生 `<dialog>`＋combobox 模式，可搜尋區塊、作品與動作 |
+| 👥 **身分切換** | 同一套進銷存系統的老闆、店長、店員畫面直接切換比較 |
 | 🎬 **作品影片** | 捲到畫面內自動靜音循環播放，離開畫面暫停；只載入看得到的影片，每支都可手動暫停 |
-| 🌗 **雙主題** | 淺色（paper）／深色（ink），預設跟隨系統，切換結果以 `localStorage` 記住，載入前套用避免閃爍 |
+| 🌗 **雙主題** | 淺色（paper）／深色（ink），預設跟隨系統，以 View Transitions 圓形展開，切換結果以 `localStorage` 記住，載入前套用避免閃爍 |
 | 🧭 **兩側導覽** | 寬螢幕（≥1360px）左右留白顯示縱書區塊名稱與 commit 進度欄，不覆蓋內容 |
 | ✨ **質感細節** | 邊緣柔光、極淡底紋顆粒、經歷 commit graph 依序進場 |
 | 📖 **中文排版** | `word-break: keep-all` 只在標點處斷行，關鍵詞組不拆開；手機改回一般斷行 |
@@ -99,6 +104,7 @@
 | **HTML5** | 語意化結構、ARIA 屬性、Open Graph meta |
 | **CSS3** | Grid、Flexbox、Custom Properties、`clamp()`、`color-mix()`、`mask-image`、`writing-mode`、`text-wrap: balance / pretty` |
 | **JavaScript**（Vanilla） | 主題切換、`IntersectionObserver`（導覽高亮、經歷進場、影片自動播放）、`requestAnimationFrame` 節流的捲動進度 |
+| **View Transitions／Scroll-driven Animations** | 主題切換與作品篩選轉場、資料條隨捲動展開；不支援的瀏覽器直接顯示完成狀態 |
 | **SVG** | 時間總覽線圖、底紋顆粒（`feTurbulence`）、主題切換圖示 |
 | **ffmpeg** | 作品影片轉為 720p／30fps H.264、去除音軌、`faststart` 以利串流 |
 
@@ -117,10 +123,14 @@
 ## 專案結構
 
 ```
-AtayaHtml/
+portfolio/
 ├── index.html                  # 主頁面
 ├── contact.html                # 履歷 PDF 線上瀏覽頁
-├── app.js                      # 主題切換、側欄進度、影片自動播放、進場動畫
+├── app.js                      # 主題、篩選、身分切換、側欄進度、影片自動播放
+├── js/
+│   ├── lab.js                  # 互動拆解：出餐扣庫存模擬
+│   └── palette.js              # 快速選單（Ctrl／⌘ + K）
+├── og.jpg、favicon.svg          # 社群分享圖、網站圖示
 ├── style/
 │   └── site.css                # 全站樣式（淺色／深色色票、三個斷點）
 ├── 影片/                        # 作品操作影片（720p、無聲，共約 14MB）
@@ -130,10 +140,10 @@ AtayaHtml/
 │   ├── gamehall.mp4
 │   └── japanfood.mp4
 ├── 照片/
-│   ├── 去背個人照.png
+│   ├── 去背個人照.webp
 │   └── projects/               # 作品截圖（影片封面）
 ├── 履歷pdf/
-│   └── 林家齊履歷_20261014.pdf
+│   └── 林家齊履歷_20261222.pdf
 ├── 作品1/                       # 日本美食推薦網（早期作品，站內線上展示）
 ├── 專案1/、專案2/                # 早期練習
 ├── README.md
@@ -146,7 +156,8 @@ AtayaHtml/
 
 | 作品 | 類型 | 技術 | 連結 |
 |---|---|---|---|
-| **懶飽飽智慧點餐系統** | 團隊專案，前端負責人 | Angular 19、TypeScript、Signals、Spring Boot、MySQL、Playwright | [原始碼](https://github.com/AtayalLin/Angular-Team-Frontend) |
+| **餐飲進銷存系統：ASP.NET Core 版** | 個人專案，全端 | ASP.NET Core 10、EF Core、Dapper、SQL Server、Vue 3、TypeScript、xUnit、Playwright、Docker | [Codespaces](https://codespaces.new/AtayalLin/restaurant-inventory-system-dotnet?quickstart=1)・[原始碼](https://github.com/AtayalLin/restaurant-inventory-system-dotnet) |
+| **懶飽飽智慧點餐系統** | 團隊專案，前端負責人 | Angular 19、TypeScript、Signals、Spring Boot、MySQL、Playwright | [原始碼](https://github.com/AtayalLin/LazyBaoBao-Frontend) |
 | **QSDemo 問卷管理系統** | 獨立完成，前後端分離 | Angular 19 Standalone、Spring Boot、MySQL、RESTful API | [線上展示](https://atayallin.github.io/Angular-qsdemo/)・[原始碼](https://github.com/AtayalLin/Angular-qsdemo) |
 | **Vue 日式電商 Demo** | 個人 Side Project | Vue 3、Vite、Pinia、Vue Router、Zod、Vitest、GitHub Actions | [線上展示](https://atayallin.github.io/Vueshop-Side-Project-Demo-/)・[原始碼](https://github.com/AtayalLin/Vueshop-Side-Project-Demo-) |
 | **智慧餐飲進銷存管理系統** | 個人專案，前後端 | React 19、TypeScript、Spring Boot、MySQL、JWT、Docker、GitHub Actions | [線上展示](https://atayallin.github.io/restaurant-inventory-system-React/)・[前端](https://github.com/AtayalLin/restaurant-inventory-system-React)・[後端](https://github.com/AtayalLin/restaurant-inventory-system-api) |
@@ -193,8 +204,8 @@ AtayaHtml/
 ## 本地運行
 
 ```bash
-git clone https://github.com/AtayalLin/AtayaHtml.git
-cd AtayaHtml
+git clone https://github.com/AtayalLin/portfolio.git
+cd portfolio
 ```
 
 推薦使用 VS Code **Live Server**：右鍵 `index.html` →「Open with Live Server」。
@@ -203,7 +214,7 @@ cd AtayaHtml
 
 ## 維護說明
 
-- **改了 CSS 或 JS 後**：把 `index.html` 與 `contact.html` 裡的 `site.css?v=5`、`app.js?v=5` 版本號加 1，訪客才不會讀到舊快取。
+- **改了 CSS 或 JS 後**：把 `index.html` 與 `contact.html` 裡的 `site.css?v=6`、`app.js?v=6` 版本號加 1，訪客才不會讀到舊快取。
 - **新增作品影片**：先壓縮再放進 `影片/`，例如：
   ```bash
   ffmpeg -i 原始影片.mp4 -an -vf "fps=30,scale=1280:-2" -c:v libx264 -crf 30 -preset slow -movflags +faststart 影片/新作品.mp4
@@ -222,6 +233,14 @@ cd AtayaHtml
 > 使用了 `color-mix()`、`text-wrap: balance / pretty`、`mask-image`、`backdrop-filter`。較舊的瀏覽器會失去部分細節（例如文字平衡換行、毛玻璃效果），但版面結構與內容都能正常閱讀。
 
 ## 更新紀錄
+
+### 2026/12/22：互動改版
+
+- 依新版履歷更新內容，ASP.NET Core 進銷存系統列為第一個代表作
+- 新增互動拆解、作品篩選、身分切換、快速選單與姓名尺寸線
+- 主題切換改用 View Transitions，成果數字加上資料條
+- 截圖改為 WebP，補上社群分享圖、favicon，修正標籤對比與定義清單結構
+- repository 由 `AtayaHtml` 改名為 `portfolio`
 
 ### 2026/10/12：依新版履歷全面翻新
 
@@ -249,11 +268,11 @@ cd AtayaHtml
 
 | 管道 | 連結 |
 |---|---|
-| ✉️ Email | <a437777@gmail.com> |
+| ✉️ Email | <a437777jp@gmail.com> |
 | 📞 電話 | 0967-187-303 |
 | 🐙 GitHub | [github.com/AtayalLin](https://github.com/AtayalLin) |
 | 📍 所在地 | 高雄市左營區（可到台北、新北、台中，或遠端） |
-| 📄 履歷 | [線上瀏覽](https://atayallin.github.io/AtayaHtml/contact.html)・[下載 PDF](履歷pdf/林家齊履歷_20261014.pdf) |
+| 📄 履歷 | [線上瀏覽](https://atayallin.github.io/portfolio/contact.html)・[下載 PDF](履歷pdf/林家齊履歷_20261222.pdf) |
 
 ## 授權
 

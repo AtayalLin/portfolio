@@ -4,12 +4,20 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>林家齊｜前端工程師作品集</title>
-<meta name="description" content="林家齊，前端工程師／全端工程師。Angular 19 為主力、Vue 3 次專長，完成 840 小時 Java 全端培訓，曾任團隊專案前端負責人。求職中，錄取後一週可上班。" />
+<meta name="description" content="林家齊，前端工程師。Angular 19 為主力，可用 Vue 3、React 19 獨立開發，並具備 ASP.NET Core 與 Spring Boot 後端實作能力。求職中，錄取後一週可上班。" />
+<link rel="canonical" href="https://atayallin.github.io/portfolio/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://atayallin.github.io/portfolio/" />
 <meta property="og:title" content="林家齊｜前端工程師作品集" />
-<meta property="og:description" content="Angular 19、Vue 3、TypeScript、Spring Boot。從行政與資料處理工作轉職前端，作品、經歷與每段空檔期都整理在這裡。" />
-<meta property="og:image" content="https://atayallin.github.io/AtayaHtml/照片/projects/lazybaobao.jpg" />
+<meta property="og:description" content="Angular 19、Vue 3、TypeScript，可全端開發。543 項自動測試的進銷存系統、團隊 POS 前端負責人，作品可直接操作。" />
+<meta property="og:image" content="https://atayallin.github.io/portfolio/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <meta name="theme-color" content="#F4F5F1" />
 <script>
+  document.documentElement.classList.add("js");
   /* 在繪製前套用主題，避免畫面閃爍 */
   try {
     var t = localStorage.getItem("ataya-theme");
@@ -20,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" />
-<link rel="stylesheet" href="style/site.css?v=5" />
+<link rel="stylesheet" href="style/site.css?v=6" />
 </head>
 <body>
 <a class="skip" href="#main">跳到主要內容</a>
@@ -40,6 +48,7 @@
   <ol class="rail__dots">
     <li><a href="#top" data-for="top" data-label="開場"><span>開場</span></a></li>
     <li><a href="#work" data-for="work" data-label="專案作品"><span>專案作品</span></a></li>
+    <li><a href="#lab" data-for="lab" data-label="互動拆解"><span>互動拆解</span></a></li>
     <li><a href="#career" data-for="career" data-label="經歷"><span>經歷</span></a></li>
     <li><a href="#skills" data-for="skills" data-label="技術能力"><span>技術能力</span></a></li>
     <li><a href="#credentials" data-for="credentials" data-label="學歷證照"><span>學歷證照</span></a></li>
@@ -55,17 +64,22 @@
     </a>
     <nav class="nav" aria-label="頁面區塊">
       <a href="#work">作品</a>
+      <a href="#lab">互動拆解</a>
       <a href="#career">經歷</a>
       <a href="#skills">技能</a>
       <a href="#credentials">學歷證照</a>
       <a href="#contact">聯絡</a>
     </nav>
     <div class="topbar__actions">
+      <button class="cmd-btn needs-js" type="button" data-palette-open aria-haspopup="dialog" aria-label="開啟快速選單">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.2"/><path d="M15.6 15.6 20 20"/></svg>
+        <kbd data-palette-key>Ctrl K</kbd>
+      </button>
       <button class="theme-btn" type="button" aria-pressed="false" aria-label="切換深色模式">
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
         <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
       </button>
-      <a class="btn btn--solid btn--sm" href="履歷pdf/林家齊履歷_20261014.pdf" download>下載履歷</a>
+      <a class="btn btn--solid btn--sm" href="履歷pdf/林家齊履歷_20261222.pdf" download>下載履歷</a>
     </div>
   </div>
 </header>
@@ -77,13 +91,18 @@
   <div class="wrap hero__grid">
     <div class="hero__text">
       <p class="status"><span class="status__dot" aria-hidden="true"></span>求職中，錄取後一週可上班</p>
-      <h1 class="hero__name">林家齊</h1>
-      <p class="hero__role">前端工程師／全端工程師</p>
-      <p class="hero__lead">從行政與資料處理工作轉職前端。以 <span class="nw">Angular 19 + TypeScript</span> 為主力，擔任過多角色 POS 點餐系統的團隊前端負責人，也獨立完成 <span class="nw">Angular + Spring Boot</span> 前後端分離專案。作品影片、測試紀錄和每一段經歷都整理在這裡，可以直接驗證。</p>
+      <div class="dim">
+        <h1 class="hero__name">林家齊</h1>
+        <!-- 製圖尺寸線：數字是姓名目前實際的渲染尺寸 -->
+        <span class="dim__x needs-js" aria-hidden="true"><b data-dim="w"></b></span>
+        <span class="dim__y needs-js" aria-hidden="true"><b data-dim="h"></b></span>
+      </div>
+      <p class="hero__role">前端工程師，可全端開發</p>
+      <p class="hero__lead">以 <span class="nw">Angular 19 + TypeScript</span> 為主力，也能用 Vue 3、React 19 獨立完成專案，並具備 ASP.NET Core 與 Spring Boot 後端實作能力。擅長把點餐、POS、進銷存這類多角色流程，整理成好維護、有測試守著的架構。</p>
       <div class="hero__cta">
         <a class="btn btn--solid" href="#work">看作品</a>
-        <a class="btn btn--line" href="#career">看轉職歷程</a>
-        <a class="btn btn--text" href="mailto:a437777@gmail.com">a437777@gmail.com</a>
+        <a class="btn btn--line" href="#lab">操作互動拆解</a>
+        <a class="btn btn--text" href="mailto:a437777jp@gmail.com">a437777jp@gmail.com</a>
       </div>
 
       <dl class="spec" aria-label="常用技術">
@@ -92,12 +111,12 @@
           <dd><ul class="spec__chips"><li class="is-main">Angular 19</li><li>Vue 3</li><li>React 19</li><li>TypeScript</li><li>Pinia</li></ul></dd>
         </div>
         <div class="spec__row">
-          <dt>後端串接</dt>
-          <dd><ul class="spec__chips"><li>Spring Boot</li><li>MySQL</li><li>RESTful API</li></ul></dd>
+          <dt>後端開發</dt>
+          <dd><ul class="spec__chips"><li>ASP.NET Core</li><li>Spring Boot</li><li>MySQL</li><li>SQL Server</li></ul></dd>
         </div>
         <div class="spec__row">
           <dt>測試部署</dt>
-          <dd><ul class="spec__chips"><li>Playwright E2E</li><li>Vitest</li><li>GitHub Actions</li><li>n8n</li></ul></dd>
+          <dd><ul class="spec__chips"><li>Playwright E2E</li><li>xUnit</li><li>GitHub Actions</li><li>Docker</li></ul></dd>
         </div>
       </dl>
     </div>
@@ -105,17 +124,17 @@
     <!-- 求職條件：以建築圖說標題欄的形式呈現 -->
     <aside class="tblock" aria-label="求職條件">
       <div class="tblock__photo">
-        <img src="照片/去背個人照.png" alt="林家齊的大頭照" width="410" height="551" />
+        <img src="照片/去背個人照.webp" alt="林家齊的大頭照" width="410" height="551" />
       </div>
       <dl class="tblock__grid">
         <div class="tblock__row"><dt>應徵職缺</dt><dd><span class="nw">前端工程師、</span><span class="nw">全端工程師</span></dd></div>
         <div class="tblock__row"><dt>主力技術</dt><dd><span class="nw">Angular 19、</span><span class="nw">Vue 3、</span><span class="nw">TypeScript</span></dd></div>
         <div class="tblock__row"><dt>工作地點</dt><dd><span class="nw">高雄、台北、新北、台中，</span><span class="nw">可遠端</span></dd></div>
         <div class="tblock__row"><dt>工作型態</dt><dd><span class="nw">全職或兼職，</span><span class="nw">日班或半天班</span></dd></div>
-        <div class="tblock__row tblock__row--split">
-          <div><dt>繪製</dt><dd>林家齊</dd></div>
-          <div><dt>更新</dt><dd><time datetime="2026-10">2026/10</time></dd></div>
-        </div>
+      </dl>
+      <dl class="tblock__row tblock__row--split">
+        <div><dt>繪製</dt><dd>林家齊</dd></div>
+        <div><dt>更新</dt><dd><time datetime="2026-12">2026/12</time></dd></div>
       </dl>
     </aside>
   </div>
@@ -157,10 +176,14 @@
     </div>
 
     <ul class="proof" aria-label="可驗證的成果">
-      <li><a href="#credentials"><strong>840 小時</strong><span>Java 全端培訓，2026/5 結訓</span></a></li>
-      <li><a href="#work"><strong>6 件</strong><span>主要專案作品，含團隊與獨立開發</span></a></li>
-      <li><a href="#lazybaobao"><strong>25 / 25</strong><span>Playwright E2E regression 全數通過</span></a></li>
-      <li><a href="#qsdemo"><strong>60 次提交</strong><span>QSDemo 從 v1.0.0 迭代到 v2.5.0</span></a></li>
+      <li><a href="#dotnet"><strong>543 <small>項</small></strong><span>自動測試，每次推送由 CI 執行</span>
+        <i class="viz viz--split" aria-hidden="true"><b style="flex:528"></b><b style="flex:15"></b></i><em>xUnit 528、Playwright 15</em></a></li>
+      <li><a href="#react-inventory"><strong>-66<small>%</small></strong><span>React 進銷存的主程式包</span>
+        <i class="viz viz--bars" aria-hidden="true"><b style="--w:1"></b><b style="--w:.342"></b></i><em>848 KB → 290 KB</em></a></li>
+      <li><a href="#lazybaobao"><strong>25 <small>/ 25</small></strong><span>懶飽飽 E2E 回歸測試通過</span>
+        <i class="viz viz--cells" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></i><em>全部跑完 18 秒</em></a></li>
+      <li><a href="#credentials"><strong>840 <small>小時</small></strong><span>Java 全端培訓，已結訓</span>
+        <i class="viz viz--cells" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></i><em>2025/11 – 2026/5</em></a></li>
     </ul>
   </div>
 </section>
@@ -170,98 +193,136 @@
   <div class="wrap">
     <header class="section__head">
       <h2 id="work-title">專案作品</h2>
-      <p>兩個 Angular + Spring Boot 全端專案是主要代表作，其餘作品展示 Vue 3、React 19 與純前端的實作廣度。有影片的作品可以直接在這裡播放操作過程。</p>
+      <p>由主要代表作開始排列。有影片的作品會在捲到時播放操作過程，也可以依技術篩選。</p>
     </header>
 
-    <article class="feature" id="lazybaobao">
-      <div class="media media--video">
-        <video data-src="影片/lazybaobao.mp4" poster="照片/projects/lazybaobao.jpg" muted loop playsinline preload="none" aria-label="懶飽飽智慧點餐系統操作影片（無聲）"></video>
-        <button class="media__toggle" type="button" aria-label="暫停懶飽飽智慧點餐系統操作影片">
-          <span class="media__icon" aria-hidden="true"></span><span class="media__state">播放中</span><time>2:17</time>
-        </button>
+    <div class="filter needs-js" role="group" aria-label="依技術篩選作品">
+      <button type="button" data-filter="all" aria-pressed="true">全部</button>
+      <button type="button" data-filter="angular" aria-pressed="false">Angular</button>
+      <button type="button" data-filter="vue" aria-pressed="false">Vue</button>
+      <button type="button" data-filter="react" aria-pressed="false">React</button>
+      <button type="button" data-filter="dotnet" aria-pressed="false">ASP.NET Core</button>
+      <button type="button" data-filter="spring" aria-pressed="false">Spring Boot</button>
+      <p class="filter__count" role="status"></p>
+    </div>
+
+    <article class="feature feature--lead" id="dotnet" data-tech="dotnet vue">
+      <div class="roles" data-roles>
+        <div class="roles__bar needs-js" role="group" aria-label="切換登入身分">
+          <button type="button" aria-pressed="true" data-role="owner" data-count="22" data-text="總部儀表板：跨門市營業額、損益與核准規則">老闆</button>
+          <button type="button" aria-pressed="false" data-role="manager" data-count="17" data-text="門市管理：待辦、叫貨、盤點與食材差異">店長</button>
+          <button type="button" aria-pressed="false" data-role="staff" data-count="6" data-text="現場作業：出餐、損耗、收貨，看不到任何金額">店員</button>
+        </div>
+        <div class="media roles__stage">
+          <img class="is-on" data-role="owner" src="照片/projects/dotnet-owner.webp" alt="老闆登入後的總部儀表板，顯示營業額、成本率與損益摘要" width="1440" height="900" />
+          <img data-role="manager" src="照片/projects/dotnet-manager.webp" alt="店長登入後的門市首頁，顯示待辦與近 14 天營業額" width="1440" height="900" loading="lazy" />
+          <img data-role="staff" src="照片/projects/dotnet-staff.webp" alt="店員登入後的現場作業畫面，只有出餐、損耗、收貨與盤點" width="1440" height="900" loading="lazy" />
+        </div>
+        <p class="roles__note" aria-live="polite"><strong><span data-role-count>22</span> 項權限</strong><span data-role-text>總部儀表板：跨門市營業額、損益與核准規則</span></p>
       </div>
       <div class="feature__body">
-        <p class="tagline"><span class="pill pill--accent">團隊專案，前端負責人</span><time>2026/4 – 2026/5</time></p>
-        <h3>懶飽飽智慧點餐系統</h3>
-        <p class="feature__desc">餐飲管理系統，涵蓋客戶端、員工 POS 與管理後台三種角色介面。團隊在一個月內完成主要功能，我負責前端架構與整合。</p>
+        <p class="tagline"><span class="pill pill--accent">個人專案，全端</span><time>2026/11 起</time></p>
+        <h3>餐飲進銷存系統：ASP.NET Core 版</h3>
+        <p class="feature__desc">連鎖餐飲的叫貨、核准、收貨、出餐扣庫存、損耗、盤點到損益表，完整串接 62 支 API。三種身分、四種業態各有不同的畫面與出餐方式。</p>
         <ul class="ticks">
-          <li>規劃前端架構，用 Angular Signals 管理跨元件狀態，讓客戶下單、訂單狀態與 POS 看板同步</li>
-          <li>串接 Spring Boot + MySQL RESTful API，設計 Mock／真實 API 切換機制，前後端可以並行開發</li>
-          <li>實作點餐、購物車、結帳、信用卡互動、行動支付 QR Code 與角色權限控制</li>
-          <li>導入 Playwright E2E 與 API Mock，涵蓋登入、角色導向、權限、POS 與後台，25 項 regression 全數通過</li>
-          <li>用 AI Agent 輔助測試規劃、案例產生、失敗分析與 test healing，結果由我人工確認</li>
+          <li>出餐在同一個交易中依配方扣除所有食材，任一不足就整筆不扣；20 項競態測試確認衝突只會回傳 404／409，不會出現 500</li>
+          <li>權限由後端算成 22 項清單，前端只依清單顯示；132 個探測實際呼叫 API，確認清單與後端一致</li>
+          <li>前端從原生 JavaScript 遷移到 Vue 3 + TypeScript + Pinia，保留舊測試依賴的畫面屬性，讓原本的 Playwright 測試直接驗證新版本</li>
+          <li>刻意移除權限、鎖定等關鍵程式碼，確認對應的測試真的會失敗</li>
         </ul>
-        <ul class="stack" aria-label="使用技術"><li>Angular 19</li><li>TypeScript</li><li>Angular Signals</li><li>Spring Boot</li><li>MySQL</li><li>Playwright</li></ul>
-        <p class="links"><a href="https://github.com/AtayalLin/Angular-Team-Frontend" target="_blank" rel="noopener">前端原始碼</a></p>
+        <figure class="drop" aria-label="單店日報讀取頁數，加上涵蓋索引後由 9,539 頁降到 40 頁">
+          <figcaption>單店日報讀取頁數（約 400 萬筆資料）</figcaption>
+          <div aria-hidden="true"><span>加索引前</span><i style="--w:1"></i><b>9,539</b></div>
+          <div aria-hidden="true"><span>加索引後</span><i style="--w:.0042"></i><b>40</b></div>
+        </figure>
+        <ul class="stack" aria-label="使用技術"><li>ASP.NET Core 10</li><li>EF Core</li><li>Dapper</li><li>SQL Server</li><li>Vue 3</li><li>TypeScript</li><li>Pinia</li><li>xUnit</li><li>Playwright</li><li>Docker</li></ul>
+        <p class="links"><a href="https://codespaces.new/AtayalLin/restaurant-inventory-system-dotnet?quickstart=1" target="_blank" rel="noopener">在 Codespaces 開啟</a><a href="https://github.com/AtayalLin/restaurant-inventory-system-dotnet" target="_blank" rel="noopener">原始碼</a><a href="#lab">看扣庫存怎麼運作</a></p>
       </div>
     </article>
 
-    <article class="feature feature--flip" id="qsdemo">
+    <article class="feature feature--flip" id="lazybaobao" data-tech="angular spring">
+      <div class="media media--video">
+          <video data-src="影片/lazybaobao.mp4" poster="照片/projects/lazybaobao.webp" muted loop playsinline preload="none" aria-label="懶飽飽智慧點餐系統操作影片（無聲）"></video>
+          <button class="media__toggle" type="button" aria-label="播放懶飽飽智慧點餐系統操作影片">
+            <span class="media__icon" aria-hidden="true"></span><span class="media__state">播放影片</span><time>2:17</time>
+          </button>
+        </div>
+      <div class="feature__body">
+        <p class="tagline"><span class="pill pill--accent">團隊專案，前端負責人</span><time>2026/4 – 2026/5</time></p>
+        <h3>懶飽飽智慧點餐系統</h3>
+        <p class="feature__desc">餐飲點餐與營運系統，含客戶端、員工 POS、分店長、老闆後台四種介面，8 人團隊一個月內交付。我負責前端架構、多角色流程與前後端串接，也參與後端除錯。</p>
+        <ul class="ticks">
+          <li>用 Angular Signals 建立共用的訂單服務，客戶下單後，POS 看板與訂單追蹤頁看到同一份資料</li>
+          <li>依 STAFF／REGION_MANAGER／ADMIN 規劃路由與權限檢查，角色不符就進不了對應頁面</li>
+          <li>API 請求集中到 ApiService；遇到 Spring Boot 路由失效與 MySQL 型別轉換錯誤，直接追到後端修正</li>
+          <li>用 Playwright 攔截 API、依 TypeScript 型別回傳假資料，後端沒啟動也能跑完 25 項 E2E</li>
+        </ul>
+        <ul class="stack" aria-label="使用技術"><li>Angular 19</li><li>TypeScript</li><li>Angular Signals</li><li>Spring Boot</li><li>MySQL</li><li>Playwright</li></ul>
+        <p class="links"><a href="https://github.com/AtayalLin/LazyBaoBao-Frontend" target="_blank" rel="noopener">前端原始碼</a></p>
+      </div>
+    </article>
+
+    <article class="feature" id="react-inventory" data-tech="react spring">
+      <div class="media media--video">
+          <video data-src="影片/react.mp4" poster="照片/projects/react-inventory.webp" muted loop playsinline preload="none" aria-label="React 進銷存管理系統操作影片（無聲）"></video>
+          <button class="media__toggle" type="button" aria-label="播放React 進銷存管理系統操作影片">
+            <span class="media__icon" aria-hidden="true"></span><span class="media__state">播放影片</span><time>2:59</time>
+          </button>
+        </div>
+      <div class="feature__body">
+        <p class="tagline"><span class="pill pill--accent">個人專案，前後端</span><time>2026/6 起</time></p>
+        <h3>智慧餐飲進銷存：React + Spring Boot 版</h3>
+        <p class="feature__desc">ASP.NET Core 版的前身，前端、後端 API、資料庫與部署都由我設計與實作。線上展示可用 owner／manager／staff 登入，密碼 demo1234。</p>
+        <ul class="ticks">
+          <li>依近四週同星期平均銷量預測需求，套用最低訂購量與可叫貨日，自動產生採購單</li>
+          <li>拆分頁面並在閒置時預先載入，主程式包從 848 KB 降到 290 KB，Lighthouse 效能 86 → 94、無障礙 94 → 100</li>
+          <li>交易與樂觀鎖處理多門市同時扣庫存，JWT 搭配 Spring Security 擋下越權請求</li>
+          <li>共 73 項測試（Vitest 48、Playwright 7、JUnit 18），由 GitHub Actions 執行</li>
+        </ul>
+        <ul class="stack" aria-label="使用技術"><li>React 19</li><li>TypeScript</li><li>TanStack Query</li><li>Tailwind CSS</li><li>Spring Boot</li><li>MySQL</li><li>JWT</li><li>Docker</li></ul>
+        <p class="links"><a href="https://atayallin.github.io/restaurant-inventory-system-React/" target="_blank" rel="noopener">線上展示</a><a href="https://github.com/AtayalLin/restaurant-inventory-system-React" target="_blank" rel="noopener">前端原始碼</a><a href="https://github.com/AtayalLin/restaurant-inventory-system-api" target="_blank" rel="noopener">後端原始碼</a></p>
+      </div>
+    </article>
+
+    <article class="feature feature--flip" id="qsdemo" data-tech="angular spring">
       <a class="media media--link" href="https://atayallin.github.io/Angular-qsdemo/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-        <img src="照片/projects/qsdemo.jpg" alt="" loading="lazy" width="1728" height="907" />
+        <img src="照片/projects/qsdemo.webp" alt="" loading="lazy" width="1440" height="756" />
       </a>
       <div class="feature__body">
         <p class="tagline"><span class="pill pill--accent">獨立完成，前後端分離</span><time>2026/2 – 2026/3</time></p>
         <h3>QSDemo 問卷管理系統</h3>
-        <p class="feature__desc">前端 Angular 19 Standalone Components，後端 Spring Boot + MySQL，涵蓋一般使用者、會員中心與管理員流程，前後端 repository 分開管理。</p>
+        <p class="feature__desc">Angular 19 + Spring Boot + MySQL 的問卷平台，涵蓋填答者、會員中心、管理員三種流程。</p>
         <ul class="ticks">
-          <li>獨立完成問卷建立、發佈與取消發佈、填答、預覽、歷史紀錄及管理後台</li>
-          <li>用 Angular Router state 在填答頁和預覽頁之間傳遞資料，不依賴 localStorage 保存流程狀態</li>
-          <li>串接 Spring Boot RESTful API，處理表單資料、權限與錯誤流程</li>
-          <li>從 v1.0.0 迭代到 v2.5.0，共 60 次提交，保留功能擴充與問題修正紀錄</li>
+          <li>填答歷史永遠是空的，卻沒有任何錯誤訊息：從前端一路追到後端，找出 Request 物件的 getter 寫死回傳值</li>
+          <li>用「問卷＋題目＋email」複合主鍵，在資料庫層直接擋下重複填答</li>
+          <li>用 Router state 在填答與預覽之間傳遞答案，返回修改時內容保留；HTTP 攔截器統一處理 API 錯誤</li>
         </ul>
         <ul class="stack" aria-label="使用技術"><li>Angular 19</li><li>Standalone Components</li><li>Spring Boot</li><li>MySQL</li><li>RESTful API</li></ul>
-        <p class="links">
-          <a href="https://atayallin.github.io/Angular-qsdemo/" target="_blank" rel="noopener">線上展示</a>
-          <a href="https://github.com/AtayalLin/Angular-qsdemo" target="_blank" rel="noopener">原始碼</a>
-        </p>
+        <p class="links"><a href="https://atayallin.github.io/Angular-qsdemo/" target="_blank" rel="noopener">線上展示</a><a href="https://github.com/AtayalLin/Angular-qsdemo" target="_blank" rel="noopener">原始碼</a></p>
       </div>
     </article>
 
-    <h3 class="subhead">其他作品</h3>
+    <h3 class="subhead" data-minis-title>其他作品</h3>
     <div class="minis">
-      <article class="mini">
+      <article class="mini" data-tech="vue">
         <div class="media media--video">
-        <video data-src="影片/vueshop.mp4" poster="照片/projects/vue-shop.jpg" muted loop playsinline preload="none" aria-label="Vue 日式電商操作影片（無聲）"></video>
-        <button class="media__toggle" type="button" aria-label="暫停Vue 日式電商操作影片">
-          <span class="media__icon" aria-hidden="true"></span><span class="media__state">播放中</span><time>2:35</time>
-        </button>
-      </div>
+          <video data-src="影片/vueshop.mp4" poster="照片/projects/vue-shop.webp" muted loop playsinline preload="none" aria-label="Vue 日式電商操作影片（無聲）"></video>
+          <button class="media__toggle" type="button" aria-label="播放Vue 日式電商操作影片">
+            <span class="media__icon" aria-hidden="true"></span><span class="media__state">播放影片</span><time>2:35</time>
+          </button>
+        </div>
         <div class="mini__body">
-          <p class="tagline"><span class="pill">個人 Side Project</span><time>2025/8 起</time></p>
-          <h4>Vue 日式電商 Demo</h4>
-          <p>完整購物流程：登入註冊、商品瀏覽、購物車、結帳、訂單紀錄。結帳表單用 vee-validate + Zod 驗證，計價邏輯抽成 usePricing composable，並配置 Vitest 與 Playwright。</p>
-          <ul class="stack"><li>Vue 3</li><li>Vite</li><li>Pinia</li><li>Vue Router</li><li>Zod</li><li>Vitest</li><li>GitHub Actions</li></ul>
-          <p class="links">
-            <a href="https://atayallin.github.io/Vueshop-Side-Project-Demo-/" target="_blank" rel="noopener">線上展示</a>
-            <a href="https://github.com/AtayalLin/Vueshop-Side-Project-Demo-" target="_blank" rel="noopener">原始碼</a>
-          </p>
+          <p class="tagline"><span class="pill">個人專案</span><time>2025/8 起</time></p>
+          <h4>日式電商 Demo</h4>
+          <p>登入、商品瀏覽、購物車、結帳到訂單紀錄完整可操作。結帳表單用 vee-validate + Zod 即時提示錯誤欄位，計價邏輯抽成 usePricing composable 讓多頁共用。</p>
+          <ul class="stack"><li>Vue 3</li><li>Vite</li><li>Pinia</li><li>Zod</li><li>Vitest</li><li>GitHub Actions</li></ul>
+          <p class="links"><a href="https://atayallin.github.io/Vueshop-Side-Project-Demo-/" target="_blank" rel="noopener">線上展示</a><a href="https://github.com/AtayalLin/Vueshop-Side-Project-Demo-" target="_blank" rel="noopener">原始碼</a></p>
         </div>
       </article>
 
-      <article class="mini">
+      <article class="mini" data-tech="vue">
         <div class="media media--video">
-        <video data-src="影片/react.mp4" poster="照片/projects/react-inventory.jpg" muted loop playsinline preload="none" aria-label="智慧餐飲進銷存管理系統操作影片（無聲）"></video>
-        <button class="media__toggle" type="button" aria-label="暫停智慧餐飲進銷存管理系統操作影片">
-          <span class="media__icon" aria-hidden="true"></span><span class="media__state">播放中</span><time>2:59</time>
-        </button>
-      </div>
-        <div class="mini__body">
-          <p class="tagline"><span class="pill">個人專案，前後端</span><time>2026/6 起</time></p>
-          <h4>智慧餐飲進銷存管理系統</h4>
-          <p>React 19 + Spring Boot 前後端分離的連鎖餐飲進銷存系統：多門市與總部／店長／員工權限、JWT 登入；出餐扣庫存以交易與樂觀鎖防止超賣；依同星期銷量預測明日用量並一鍵產生採購單。前端 48 項單元＋7 項 Playwright E2E、後端 18 項測試，GitHub Actions CI；路由延遲載入讓主程式包縮小 66%，Lighthouse 效能 94、無障礙 100；線上展示以 MSW 模擬後端，可直接操作。</p>
-          <ul class="stack"><li>React 19</li><li>TypeScript</li><li>TanStack Query</li><li>Spring Boot</li><li>MySQL</li><li>JWT</li><li>Docker</li><li>Playwright</li><li>n8n</li></ul>
-          <p class="links">
-            <a href="https://atayallin.github.io/restaurant-inventory-system-React/" target="_blank" rel="noopener">線上展示</a>
-            <a href="https://github.com/AtayalLin/restaurant-inventory-system-React" target="_blank" rel="noopener">前端原始碼</a>
-            <a href="https://github.com/AtayalLin/restaurant-inventory-system-api" target="_blank" rel="noopener">後端原始碼</a>
-          </p>
-        </div>
-      </article>
-
-      <article class="mini">
-        <div class="media media--video">
-        <video data-src="影片/gamehall.mp4" poster="照片/projects/game-hall.jpg" muted loop playsinline preload="none" aria-label="Vue 模擬遊戲大廳操作影片（無聲）"></video>
+        <video data-src="影片/gamehall.mp4" poster="照片/projects/game-hall.webp" muted loop playsinline preload="none" aria-label="Vue 模擬遊戲大廳操作影片（無聲）"></video>
         <button class="media__toggle" type="button" aria-label="暫停Vue 模擬遊戲大廳操作影片">
           <span class="media__icon" aria-hidden="true"></span><span class="media__state">播放中</span><time>0:54</time>
         </button>
@@ -278,9 +339,9 @@
         </div>
       </article>
 
-      <article class="mini">
+      <article class="mini" data-tech="web">
         <div class="media media--video">
-        <video data-src="影片/japanfood.mp4" poster="照片/projects/japan-food.jpg" muted loop playsinline preload="none" aria-label="日本美食推薦網操作影片（無聲）"></video>
+        <video data-src="影片/japanfood.mp4" poster="照片/projects/japan-food.webp" muted loop playsinline preload="none" aria-label="日本美食推薦網操作影片（無聲）"></video>
         <button class="media__toggle" type="button" aria-label="暫停日本美食推薦網操作影片">
           <span class="media__icon" aria-hidden="true"></span><span class="media__state">播放中</span><time>0:57</time>
         </button>
@@ -292,23 +353,58 @@
           <ul class="stack"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>RWD</li></ul>
           <p class="links">
             <a href="作品1/index.html" target="_blank" rel="noopener">線上展示</a>
-            <a href="https://github.com/AtayalLin/AtayaHtml/tree/main/%E4%BD%9C%E5%93%811" target="_blank" rel="noopener">原始碼</a>
+            <a href="https://github.com/AtayalLin/portfolio/tree/main/%E4%BD%9C%E5%93%811" target="_blank" rel="noopener">原始碼</a>
           </p>
         </div>
       </article>
 
-      <article class="mini mini--wide">
+      <article class="mini" data-tech="web">
+        <img class="mini__shot" src="照片/projects/atayahtml.webp" alt="" loading="lazy" width="1440" height="692" />
         <div class="mini__body">
           <p class="tagline"><span class="pill">求職作品集</span><time>2024/11 起</time></p>
           <h4>這個網站</h4>
-          <p>純 HTML、CSS、Vanilla JavaScript 手刻，無框架、無建置工具。淺色／深色主題用 localStorage 記住偏好，IntersectionObserver 處理導覽高亮與經歷動畫，三個斷點 RWD，部署於 GitHub Pages。</p>
-        </div>
-        <div class="mini__aside">
-          <ul class="stack"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>IntersectionObserver</li></ul>
-          <p class="links"><a href="https://github.com/AtayalLin/AtayaHtml" target="_blank" rel="noopener">原始碼</a></p>
+          <p>純 HTML、CSS、JavaScript 手刻，不用框架。主題切換用 View Transitions、資料條用 CSS scroll-driven animations，鍵盤可操作的快速選單以原生 dialog 實作；操作影片用 ffmpeg 從約 240 MB 壓到 14 MB。</p>
+          <ul class="stack"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>View Transitions</li><li>WCAG AA</li></ul>
+          <p class="links"><a href="https://github.com/AtayalLin/portfolio" target="_blank" rel="noopener">原始碼</a></p>
         </div>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- ═════ 互動拆解：出餐扣庫存 ═════ -->
+<section class="section section--dark" id="lab" aria-labelledby="lab-title">
+  <div class="wrap">
+    <header class="section__head">
+      <h2 id="lab-title">把一筆出餐拆開來看</h2>
+      <p>進銷存系統最難的地方，是多種食材要一起扣、多個人又同時在按。選一個情況執行，再關掉保護跑一次，就能看出交易與鎖定擋下了什麼。</p>
+    </header>
+
+    <noscript><p>這個示範需要 JavaScript。重點是：出餐時先鎖定食材，全部足夠才一次扣除，任一不足就整筆不扣。</p></noscript>
+
+    <div class="lab needs-js" data-lab>
+      <div class="lab__controls">
+        <div class="lab__scenes" role="group" aria-label="選擇情況">
+          <button type="button" data-scene="enough" aria-pressed="false"><strong>食材都足夠</strong><span>一位店員出餐 10 份</span></button>
+          <button type="button" data-scene="short" aria-pressed="false"><strong>其中一項不足</strong><span>豬肉片只夠 6 份</span></button>
+          <button type="button" data-scene="race" aria-pressed="true"><strong>兩人同時出餐</strong><span>庫存只夠其中一人</span></button>
+        </div>
+        <button class="lab__guard" type="button" role="switch" aria-checked="true" data-guard><i aria-hidden="true"></i><span>交易與鎖定</span><b data-guard-text>開啟</b></button>
+        <button class="btn lab__run" type="button" data-run>執行出餐</button>
+      </div>
+
+      <div class="lab__stock">
+        <h3>庫存</h3>
+        <ul data-stock></ul>
+      </div>
+
+      <div class="lab__log">
+        <h3>執行過程</h3>
+        <ol data-log></ol>
+        <p class="lab__result" data-result role="status"></p>
+      </div>
+    </div>
+    <p class="lab__foot">瀏覽器內的簡化模擬，數量為示範資料。實際系統以 C#、EF Core 與 SQL Server 完成，<a href="https://github.com/AtayalLin/restaurant-inventory-system-dotnet" target="_blank" rel="noopener">原始碼與測試在 GitHub</a>。</p>
   </div>
 </section>
 
@@ -331,9 +427,10 @@
         <div class="node__card">
           <p class="node__time"><time>2023/10 – 至今</time><span class="node__ref">HEAD</span></p>
           <h3>前端工程轉職：進修與專案實作</h3>
-          <p>確認以前端／軟體開發為長期方向後，從 HTML、CSS、JavaScript 一路學到 TypeScript、Angular、Vue 與 React，再用 840 小時全端培訓補上後端與整合能力。目前以前端工程師方向求職。</p>
+          <p>確認以前端／軟體開發為長期方向後，從 HTML、CSS、JavaScript 一路學到 TypeScript、Angular、Vue 與 React，再用 840 小時全端培訓補上後端與整合能力，並以團隊與個人專案累積 ASP.NET Core、Spring Boot 與自動化測試實作。</p>
           <ol class="steps">
-            <li><time>2026/6 起</time><span>完成 React 19 + Spring Boot 全端專案，第三個框架進入實戰</span></li>
+            <li><time>2026/11 起</time><span>ASP.NET Core 10 + Vue 3 進銷存系統，543 項自動測試由 CI 執行</span></li>
+            <li><time>2026/6 起</time><span>獨立完成 React 19 + Spring Boot 進銷存系統，附線上展示</span></li>
             <li><time>2026/4 – 5</time><span>懶飽飽智慧點餐系統，擔任團隊前端負責人</span></li>
             <li><time>2026/2 – 3</time><span>獨立完成 QSDemo 前後端分離問卷系統</span></li>
             <li><time>2025/11 – 2026/5</time><span>Java 全端整合實務運用就業養成班，840 小時結訓</span></li>
@@ -411,7 +508,7 @@
           <div><dt>工作經驗</dt><dd><strong>3 段</strong><span>行政與資料處理，涵蓋<span class="nw">學校、</span><span class="nw">公部門、</span><span class="nw">工程公司</span></span></dd></div>
           <div><dt>空檔期</dt><dd><strong>2 段</strong><span>原因與期間內容都在左側支線說明</span></dd></div>
         </dl>
-        <a class="btn btn--solid summary__cta" href="履歷pdf/林家齊履歷_20261014.pdf" download>下載完整履歷</a>
+        <a class="btn btn--solid summary__cta" href="履歷pdf/林家齊履歷_20261222.pdf" download>下載完整履歷</a>
       </div>
     </aside>
     </div>
@@ -423,35 +520,51 @@
   <div class="wrap">
     <header class="section__head">
       <h2 id="skills-title">技術能力</h2>
-      <p>每一項都能對應到上面至少一個作品。</p>
+      <p>點選框架，可以直接篩出用到它的作品。</p>
     </header>
 
     <div class="tiers">
-      <div class="tier tier--main">
+      <a class="tier tier--main" href="#work" data-filter-link="angular">
         <p class="tier__label">主力</p>
         <p class="tier__name">Angular 19</p>
-        <p>Standalone Components、Signals、Router、表單驗證。兩個全端專案的主要框架。</p>
-      </div>
-      <div class="tier">
-        <p class="tier__label">次專長</p>
+        <p>Signals、Standalone Components、RxJS、Router。團隊點餐系統與問卷平台的主要框架。</p>
+        <span class="tier__go">看 2 件作品</span>
+      </a>
+      <a class="tier" href="#work" data-filter-link="vue">
+        <p class="tier__label">可獨立開發</p>
         <p class="tier__name">Vue 3</p>
-        <p>Vite、Pinia、Vue Router、Composition API。可獨立完成整個專案。</p>
-      </div>
-      <div class="tier">
-        <p class="tier__label">已實作</p>
+        <p>Composition API、Pinia、Vue Router、Vite。完成進銷存前端遷移與電商。</p>
+        <span class="tier__go">看 3 件作品</span>
+      </a>
+      <a class="tier" href="#work" data-filter-link="react">
+        <p class="tier__label">可獨立開發</p>
         <p class="tier__name">React 19</p>
-        <p>TanStack Query、React Hook Form＋Zod、code splitting。完成含 JWT、測試與 CI 的全端作品。</p>
-      </div>
+        <p>TanStack Query、Tailwind CSS、程式碼拆分與效能調校。</p>
+        <span class="tier__go">看 1 件作品</span>
+      </a>
+      <a class="tier" href="#work" data-filter-link="dotnet">
+        <p class="tier__label">後端</p>
+        <p class="tier__name">ASP.NET Core</p>
+        <p>C#、EF Core、Dapper、SQL Server 的交易、鎖定與索引調校。</p>
+        <span class="tier__go">看 1 件作品</span>
+      </a>
+      <a class="tier" href="#work" data-filter-link="spring">
+        <p class="tier__label">後端</p>
+        <p class="tier__name">Spring Boot</p>
+        <p>Java、Spring Security、JWT 角色權限、MySQL。</p>
+        <span class="tier__go">看 3 件作品</span>
+      </a>
     </div>
 
     <dl class="skill-table">
-      <div><dt>語言</dt><dd>HTML5、CSS3／SCSS、JavaScript、TypeScript</dd></div>
-      <div><dt>前端能力</dt><dd>RESTful API 串接、狀態管理、表單驗證、RWD、角色權限控制</dd></div>
-      <div><dt>測試</dt><dd>Vitest、Playwright E2E、MSW API Mock、JUnit、Regression Testing</dd></div>
-      <div><dt>工程化</dt><dd>Git、GitHub Actions CI/CD、GitHub Pages 自動部署、版本與 CHANGELOG 紀錄</dd></div>
-      <div><dt>後端串接</dt><dd>Java、Spring Boot、Spring Security／JWT、MySQL、Docker</dd></div>
-      <div><dt>自動化</dt><dd>n8n 資料同步與通知流程</dd></div>
-      <div><dt>AI 與協作</dt><dd>Claude Code、ChatGPT、Gemini、AI Agent 輔助開發與測試；Figma、Notion</dd></div>
+      <div><dt>前端基礎</dt><dd>TypeScript（strict）、JavaScript、HTML5、CSS3／SCSS、RWD、WCAG AA 無障礙</dd></div>
+      <div><dt>表單驗證</dt><dd>Zod、vee-validate</dd></div>
+      <div><dt>資料庫</dt><dd>SQL Server、MySQL；交易、鎖定、索引調校</dd></div>
+      <div><dt>API 與權限</dt><dd>RESTful API 設計與串接、JWT 角色權限</dd></div>
+      <div><dt>測試</dt><dd>Playwright E2E、xUnit 整合測試、Vitest、JUnit、API Mock（MSW、page.route）</dd></div>
+      <div><dt>工程化</dt><dd>GitHub Actions CI、Docker／Docker Compose、GitHub Codespaces、Git 分支協作</dd></div>
+      <div><dt>效能</dt><dd>Lighthouse 調校、程式碼拆分、影片與圖片壓縮</dd></div>
+      <div><dt>輔助工具</dt><dd>Claude Code（AI 輔助開發與測試）、n8n</dd></div>
     </dl>
   </div>
 </section>
@@ -460,20 +573,20 @@
 <section class="section section--tint" id="value" aria-labelledby="value-title">
   <div class="wrap">
     <header class="section__head">
-      <h2 id="value-title">轉職背景帶來的工作習慣</h2>
+      <h2 id="value-title">我怎麼解決問題</h2>
     </header>
     <div class="values">
       <div class="value">
-        <h3>把文件和紀錄當成產出的一部分</h3>
-        <p>行政工作讓我重視流程、資料整理與文件完整度。寫程式後，延伸成對 README、CHANGELOG、版本紀錄和測試可重現性的要求。</p>
+        <h3>一路追到資料的源頭</h3>
+        <p>QSDemo 的填答歷史一直是空的，程式能編譯也不報錯。我從前端送出的資料追到後端，才發現 getter 寫死回傳值。之後每個資料物件我都逐一驗證欄位對應。</p>
       </div>
       <div class="value">
-        <h3>先拆角色與資料，再開始切版</h3>
-        <p>多角色系統先釐清權限與資料流，再決定元件與狀態怎麼切。Mock／真實 API 切換機制，讓前後端不用互相等待。</p>
+        <h3>先確認測試真的擋得住錯誤</h3>
+        <p>我會刻意拿掉權限檢查與鎖定，看測試會不會失敗。測試變紅時，先判斷是寫法問題還是產品錯誤，不靠刪除斷言換取全綠。</p>
       </div>
       <div class="value">
-        <h3>用 AI 加速，但每個結果都自己確認</h3>
-        <p>AI 用在測試規劃、案例產生與失敗分析，最後是否採用由我判斷，並用實際的 regression 結果驗證。</p>
+        <h3>讓接手的人看得懂、改得動</h3>
+        <p>行政工作讓我重視文件與流程，所以專案都附 README、設計文件、Code Review 檢查清單與可以重跑的測試。</p>
       </div>
     </div>
   </div>
@@ -515,12 +628,12 @@
     <div>
       <h2 id="contact-title">有適合的職缺，歡迎聯絡我</h2>
       <p>正在找前端工程師或全端工程師的職位，高雄、台北、新北、台中都可以，也接受遠端。錄取後一週可以上班。</p>
-      <a class="contact__mail" href="mailto:a437777@gmail.com">a437777@gmail.com</a>
+      <p class="contact__row"><a class="contact__mail" href="mailto:a437777jp@gmail.com">a437777jp@gmail.com</a><button class="copy needs-js" type="button" data-copy="a437777jp@gmail.com"><span role="status">複製</span></button></p>
     </div>
     <dl class="contact__list">
       <div><dt>電話</dt><dd><a href="tel:+886967187303">0967-187-303</a></dd></div>
       <div><dt>GitHub</dt><dd><a href="https://github.com/AtayalLin" target="_blank" rel="noopener">github.com/AtayalLin</a></dd></div>
-      <div><dt>履歷</dt><dd><a href="contact.html">線上瀏覽</a><a href="履歷pdf/林家齊履歷_20261014.pdf" download>下載 PDF</a></dd></div>
+      <div><dt>履歷</dt><dd><a href="contact.html">線上瀏覽</a><a href="履歷pdf/林家齊履歷_20261222.pdf" download>下載 PDF</a></dd></div>
       <div><dt>所在地</dt><dd>高雄市左營區</dd></div>
     </dl>
   </div>
@@ -534,6 +647,14 @@
   </div>
 </footer>
 
-<script src="app.js?v=5" defer></script>
+<dialog class="palette" data-palette aria-label="快速選單">
+  <input class="palette__input" type="text" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" aria-label="搜尋區塊、作品或動作" placeholder="搜尋區塊、作品或動作" autocomplete="off" spellcheck="false" />
+  <ul class="palette__list" id="palette-list" role="listbox" aria-label="結果"></ul>
+  <p class="palette__empty" hidden>找不到符合的項目，試試「Angular」或「履歷」</p>
+</dialog>
+
+<script src="app.js?v=6" defer></script>
+<script src="js/lab.js?v=6" defer></script>
+<script src="js/palette.js?v=6" defer></script>
 </body>
 </html>
