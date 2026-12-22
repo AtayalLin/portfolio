@@ -177,7 +177,7 @@ ffmpeg -i 原始影片.mp4 -an -vf "fps=30,scale=1280:-2" -c:v libx264 -crf 30 -
 
 ## 聯絡方式
 
-| | |
+| 管道 | 內容 |
 |:--|:--|
 | **Email** | [a437777@gmail.com](mailto:a437777@gmail.com) |
 | **電話** | 0967-187-303 |
