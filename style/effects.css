@@ -67,7 +67,7 @@
 .fx-select i:nth-child(3) { left: -5px; bottom: -5px; }
 .fx-select i:nth-child(4) { right: -5px; bottom: -5px; }
 .fx-select b {
-  position: absolute; left: 50%; bottom: -30px; transform: translateX(-50%); padding: 3px 8px; border-radius: 3px; white-space: nowrap;
+  position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); padding: 3px 8px; border-radius: 3px; white-space: nowrap;
   background: var(--accent); color: var(--accent-ink); font: 500 .75rem/1.4 var(--f-mono);
 }
 
