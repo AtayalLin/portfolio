@@ -47,7 +47,7 @@
   "url": "https://atayallin.github.io/portfolio/",
   "email": "mailto:a437777@gmail.com",
   "address": { "@type": "PostalAddress", "addressLocality": "高雄市", "addressCountry": "TW" },
-  "knowsAbout": ["Angular", "Vue", "React", "TypeScript", "ASP.NET Core", "Spring Boot"],
+  "knowsAbout": ["Angular", "Vue", "React", "TypeScript", "ASP.NET Core", "Spring Boot", "LLM 應用整合", "n8n"],
   "sameAs": ["https://github.com/AtayalLin"]
 }
 </script>
@@ -101,7 +101,7 @@
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
         <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
       </button>
-      <a class="btn btn--solid btn--sm" href="履歷pdf/林家齊履歷_20261222.pdf" download>下載履歷</a>
+      <a class="btn btn--solid btn--sm" href="履歷pdf/林家齊履歷_20261224.pdf" download>下載履歷</a>
     </div>
   </div>
 </header>
@@ -141,6 +141,10 @@
         <div class="spec__row">
           <dt>測試部署</dt>
           <dd><ul class="spec__chips"><li>Playwright E2E</li><li>xUnit</li><li>GitHub Actions</li><li>Docker</li></ul></dd>
+        </div>
+        <div class="spec__row">
+          <dt>AI 應用</dt>
+          <dd><ul class="spec__chips"><li>LLM API 串接</li><li>n8n</li><li>NVIDIA NIM</li></ul></dd>
         </div>
       </dl>
     </div>
@@ -299,12 +303,13 @@
         <h3>智慧餐飲進銷存：React + Spring Boot 版</h3>
         <p class="feature__desc">ASP.NET Core 版的前身，前端、後端 API、資料庫與部署都由我設計與實作。線上展示可用 owner／manager／staff 登入，密碼 demo1234。</p>
         <ul class="ticks">
+          <li>AI 查詢助理：用口語問營收，LLM 只判斷意圖與組織回答，數字一律由程式計算，避免算錯。另有補貨建議與菜單文案（線上展示為模擬回應）</li>
           <li>依近四週同星期平均銷量預測需求，套用最低訂購量與可叫貨日，自動產生採購單</li>
           <li>拆分頁面並在閒置時預先載入，主程式包從 848 KB 降到 290 KB，Lighthouse 效能 86 → 94、無障礙 94 → 100</li>
           <li>交易與樂觀鎖處理多門市同時扣庫存，JWT 搭配 Spring Security 擋下越權請求</li>
           <li>共 73 項測試（Vitest 48、Playwright 7、JUnit 18），由 GitHub Actions 執行</li>
         </ul>
-        <ul class="stack" aria-label="使用技術"><li>React 19</li><li>TypeScript</li><li>TanStack Query</li><li>Tailwind CSS</li><li>Spring Boot</li><li>MySQL</li><li>JWT</li><li>Docker</li></ul>
+        <ul class="stack" aria-label="使用技術"><li>React 19</li><li>TypeScript</li><li>TanStack Query</li><li>Tailwind CSS</li><li>Spring Boot</li><li>MySQL</li><li>JWT</li><li>Docker</li><li>n8n</li><li>NVIDIA NIM</li></ul>
         <p class="links"><a href="https://atayallin.github.io/restaurant-inventory-system-React/" target="_blank" rel="noopener">線上展示</a><a href="https://github.com/AtayalLin/restaurant-inventory-system-React" target="_blank" rel="noopener">前端原始碼</a><a href="https://github.com/AtayalLin/restaurant-inventory-system-api" target="_blank" rel="noopener">後端原始碼</a></p>
       </div>
     </article>
@@ -533,7 +538,7 @@
           <div><dt>工作經驗</dt><dd><strong>3 段</strong><span>行政與資料處理，涵蓋<span class="nw">學校、</span><span class="nw">公部門、</span><span class="nw">工程公司</span></span></dd></div>
           <div><dt>空檔期</dt><dd><strong>2 段</strong><span>原因與期間內容都在左側支線說明</span></dd></div>
         </dl>
-        <a class="btn btn--solid summary__cta" href="履歷pdf/林家齊履歷_20261222.pdf" download>下載完整履歷</a>
+        <a class="btn btn--solid summary__cta" href="履歷pdf/林家齊履歷_20261224.pdf" download>下載完整履歷</a>
       </div>
     </aside>
     </div>
@@ -589,7 +594,8 @@
       <div><dt>測試</dt><dd>Playwright E2E、xUnit 整合測試、Vitest、JUnit、API Mock（MSW、page.route）</dd></div>
       <div><dt>工程化</dt><dd>GitHub Actions CI、Docker／Docker Compose、GitHub Codespaces、Git 分支協作</dd></div>
       <div><dt>效能</dt><dd>Lighthouse 調校、程式碼拆分、影片與圖片壓縮</dd></div>
-      <div><dt>輔助工具</dt><dd>Claude Code（AI 輔助開發與測試）、n8n</dd></div>
+      <div><dt>AI 應用整合</dt><dd>LLM API 串接（NVIDIA NIM、串流輸出）、n8n 工作流程、意圖分類、逾時與錯誤處理</dd></div>
+      <div><dt>AI 輔助開發</dt><dd>Claude Code（開發與測試）</dd></div>
     </dl>
   </div>
 </section>
@@ -657,7 +663,7 @@
     </div>
     <dl class="contact__list">
       <div><dt>GitHub</dt><dd><a href="https://github.com/AtayalLin" target="_blank" rel="noopener">github.com/AtayalLin</a></dd></div>
-      <div><dt>履歷</dt><dd><a href="contact.html">線上瀏覽</a><a href="履歷pdf/林家齊履歷_20261222.pdf" download>下載 PDF</a></dd></div>
+      <div><dt>履歷</dt><dd><a href="contact.html">線上瀏覽</a><a href="履歷pdf/林家齊履歷_20261224.pdf" download>下載 PDF</a></dd></div>
       <div><dt>所在地</dt><dd>高雄市左營區</dd></div>
     </dl>
   </div>

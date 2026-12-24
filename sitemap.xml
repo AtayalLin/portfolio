@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- 網站地圖：列出作品集可被搜尋引擎收錄的頁面，robots.txt（使用者網站根目錄）會指向這裡 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://atayallin.github.io/portfolio/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://atayallin.github.io/portfolio/contact.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://atayallin.github.io/portfolio/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://atayallin.github.io/portfolio/contact.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://atayallin.github.io/portfolio/%E4%BD%9C%E5%93%811/index.html</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>

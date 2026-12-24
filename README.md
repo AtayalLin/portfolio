@@ -65,7 +65,7 @@
 |:--|:--|:--|:--|
 | **餐飲進銷存系統**<br>ASP.NET Core 版 | 個人，全端 | ASP.NET Core 10、EF Core、SQL Server、Vue 3 | [Codespaces](https://codespaces.new/AtayalLin/restaurant-inventory-system-dotnet?quickstart=1)<br>[原始碼](https://github.com/AtayalLin/restaurant-inventory-system-dotnet) |
 | **懶飽飽智慧點餐系統** | 8 人團隊，前端負責人 | Angular 19、Signals、Spring Boot、Playwright | [原始碼](https://github.com/AtayalLin/LazyBaoBao-Frontend) |
-| **智慧餐飲進銷存**<br>React + Spring Boot 版 | 個人，前後端 | React 19、TanStack Query、Spring Boot、MySQL | [展示](https://atayallin.github.io/restaurant-inventory-system-React/)<br>[前端](https://github.com/AtayalLin/restaurant-inventory-system-React)、[後端](https://github.com/AtayalLin/restaurant-inventory-system-api) |
+| **智慧餐飲進銷存**<br>React + Spring Boot 版 | 個人，前後端 | React 19、TanStack Query、Spring Boot、MySQL、n8n、NVIDIA NIM | [展示](https://atayallin.github.io/restaurant-inventory-system-React/)<br>[前端](https://github.com/AtayalLin/restaurant-inventory-system-React)、[後端](https://github.com/AtayalLin/restaurant-inventory-system-api) |
 | **QSDemo 問卷管理系統** | 個人，前後端 | Angular 19、Spring Boot、MySQL | [展示](https://atayallin.github.io/Angular-qsdemo/)<br>[原始碼](https://github.com/AtayalLin/Angular-qsdemo) |
 
 ### 其他作品
@@ -168,6 +168,7 @@ ffmpeg -i 原始影片.mp4 -an -vf "fps=30,scale=1280:-2" -c:v libx264 -crf 30 -
 
 | 日期 | 內容 |
 |:--|:--|
+| 2026/12/24 | 補上 AI 功能說明（LLM 查詢助理、補貨建議、菜單文案）與 AI 應用技能，更新履歷 PDF |
 | 2026/12/22 | 依新版履歷更新內容，加入互動拆解、作品篩選、身分切換、快速選單與視覺特效；專案由 `AtayaHtml` 改名為 `portfolio` |
 | 2026/10/12 | 全面翻新為「建築製圖 × Git」設計，經歷改為 commit graph，加入作品操作影片 |
 | 2026/05/26 | 年度報告風格版本 |
@@ -182,7 +183,7 @@ ffmpeg -i 原始影片.mp4 -an -vf "fps=30,scale=1280:-2" -c:v libx264 -crf 30 -
 | **Email** | [a437777@gmail.com](mailto:a437777@gmail.com) |
 | **GitHub** | [github.com/AtayalLin](https://github.com/AtayalLin) |
 | **工作地點** | 高雄、台北、新北、台中，可遠端 |
-| **履歷** | [線上瀏覽](https://atayallin.github.io/portfolio/contact.html)、[PDF](履歷pdf/林家齊履歷_20261222.pdf) |
+| **履歷** | [線上瀏覽](https://atayallin.github.io/portfolio/contact.html)、[PDF](履歷pdf/林家齊履歷_20261224.pdf) |
 
 ---
 
